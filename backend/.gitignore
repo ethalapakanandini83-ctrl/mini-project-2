@@ -1,0 +1,4 @@
+node_modules/
+workouts.json
+.DS_Store
+*.log
